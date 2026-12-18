@@ -418,7 +418,7 @@ section p {
 .image-frame {
     width: 100%;
     max-width: 400px;
-    height: 430px;
+    height: 350px;
     position: relative;
     overflow: hidden;
     border-radius: 200px 200px 0 0;
@@ -439,6 +439,7 @@ section p {
     text-transform: uppercase;
     color: #888;
 }
+
 /* =========================
    ABOUT SECTION
 ========================= */
